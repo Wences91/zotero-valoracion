@@ -12,7 +12,7 @@ Rate the items in your Zotero library from 1 to 10 and see the score at a glance
 - **Rating column** in the items list. Click its header to sort from best to worst; unrated items go last.
 - **Color bands** so that a list can be scanned quickly: green for 7–10, amber for 4–6, red for 1–3.
 - **No separate database.** A rating is a line in the item's Extra field (`Rating: 8`), so it syncs with your library, travels with exports and can be searched like any other field.
-- Rating changes can be undone with Edit → Undo (Zotero 10).
+- Rating changes can be undone with Edit → Undo (Zotero 10 or later).
 - Available in **English and Spanish**, following Zotero's language.
 
 ## Installation
@@ -23,7 +23,7 @@ Rate the items in your Zotero library from 1 to 10 and see the score at a glance
 
 Zotero installs later versions automatically.
 
-Requires Zotero 7 or later. Developed and tested on Zotero 10.
+Requires Zotero 7 or later. Tested on Zotero 10 and 11.
 
 ## How ratings are stored
 
@@ -58,6 +58,8 @@ scripts/smoke-test.sh
 installs the plugin in a real Zotero running on a temporary profile and library, drives it through the interface and reports the result (macOS only). It does not touch your own profile or library and can run while your Zotero is open. Pass a locale to test a translation, for example `scripts/smoke-test.sh es-ES`.
 
 To publish a version: update `version` in `src/manifest.json` and the changelog, run `scripts/build.sh`, commit, and create a GitHub release tagged `v<version>` with the `.xpi` attached. Installed copies find the update through `updates.json` on the `main` branch.
+
+Zotero disables a plugin whose `strict_max_version` is below the running version. When a new major version of Zotero comes out, run the smoke test against it, raise `strict_max_version` in `src/manifest.json` and publish a new version.
 
 ### Translations
 

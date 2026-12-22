@@ -12,7 +12,7 @@ Valora los elementos de tu biblioteca de Zotero del 1 al 10 y consulta la puntua
 - **Columna Valoración** en la lista de elementos. Pulsa su cabecera para ordenar de mejor a peor; los elementos sin valorar quedan al final.
 - **Franjas de color** para recorrer una lista con rapidez: verde de 7 a 10, ámbar de 4 a 6 y rojo de 1 a 3.
 - **Sin base de datos aparte.** La valoración es una línea del campo Adicional (Extra) del elemento (`Rating: 8`), así que se sincroniza con tu biblioteca, viaja con las exportaciones y se puede buscar como cualquier otro campo.
-- Los cambios de valoración se pueden deshacer con Editar → Deshacer (Zotero 10).
+- Los cambios de valoración se pueden deshacer con Editar → Deshacer (Zotero 10 o posterior).
 - Disponible en **español e inglés**, según el idioma de Zotero.
 
 ## Instalación
@@ -23,7 +23,7 @@ Valora los elementos de tu biblioteca de Zotero del 1 al 10 y consulta la puntua
 
 Zotero instala las versiones posteriores automáticamente.
 
-Requiere Zotero 7 o posterior. Desarrollado y probado en Zotero 10.
+Requiere Zotero 7 o posterior. Probado en Zotero 10 y 11.
 
 ## Cómo se guardan las valoraciones
 
@@ -58,6 +58,8 @@ scripts/smoke-test.sh
 instala el complemento en un Zotero real con un perfil y una biblioteca temporales, lo maneja a través de la interfaz e informa del resultado (solo macOS). No toca tu perfil ni tu biblioteca y puede ejecutarse con tu Zotero abierto. Indica un idioma para probar una traducción, por ejemplo `scripts/smoke-test.sh es-ES`.
 
 Para publicar una versión: actualiza `version` en `src/manifest.json` y el registro de cambios, ejecuta `scripts/build.sh`, haz el commit y crea una versión en GitHub con la etiqueta `v<versión>` y el `.xpi` adjunto. Las copias instaladas encuentran la actualización mediante `updates.json` en la rama `main`.
+
+Zotero desactiva un complemento cuyo `strict_max_version` queda por debajo de la versión en uso. Cuando salga una nueva versión mayor de Zotero, ejecuta la prueba contra ella, sube `strict_max_version` en `src/manifest.json` y publica una versión nueva.
 
 ### Traducciones
 

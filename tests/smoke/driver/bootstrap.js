@@ -187,7 +187,7 @@ async function run() {
   await delay(600);
   check('re-click same value saves nothing', modifies, before);
 
-  // ---- undo and redo (Zotero 10)
+  // ---- undo and redo (Zotero 10 or later)
   if (Zotero.UndoHistory) {
     check('rating can be undone', Zotero.UndoHistory.canUndo(), true);
     await Zotero.UndoHistory.undo();

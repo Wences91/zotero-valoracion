@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 — 2026-12-22
+
+- Compatible with Zotero 11. Earlier versions are disabled by Zotero 11 because they declared Zotero 10 as their limit.
+- Screenshots retaken on Zotero 11.
+
 ## 1.1.0 — 2026-11-20
 
 First public release.

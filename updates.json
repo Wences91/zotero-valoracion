@@ -3,13 +3,13 @@
     "valoracion@wences91.github.io": {
       "updates": [
         {
-          "version": "1.1.0",
-          "update_link": "https://github.com/Wences91/zotero-valoracion/releases/download/v1.1.0/zotero-valoracion-1.1.0.xpi",
-          "update_hash": "sha256:76d40e6fbd4791d70657675aab0e2f90192c08c28e08a843a72a3cdb78528ec1",
+          "version": "1.1.1",
+          "update_link": "https://github.com/Wences91/zotero-valoracion/releases/download/v1.1.1/zotero-valoracion-1.1.1.xpi",
+          "update_hash": "sha256:84bcbd5de35b4e87a89b2c3bdef504f3ed0e14250fb89943d698a6df5483d045",
           "applications": {
             "zotero": {
               "strict_min_version": "6.999",
-              "strict_max_version": "10.*"
+              "strict_max_version": "11.*"
             }
           }
         }
